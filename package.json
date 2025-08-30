@@ -1,0 +1,40 @@
+{
+  "name": "react-native-onboarding-wizard",
+  "version": "0.1.0",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "react-native": "dist/index.js",
+  "sideEffects": false,
+  "peerDependencies": {
+    "prop-types": "*",
+    "react": "*",
+    "react-native": "*",
+    "react-native-svg": "*"
+  },
+  "devDependencies": {
+    "typescript": "*",
+    "@types/react": "*",
+    "react": "*",
+    "react-native": "*",
+    "react-native-svg": "*"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "clean": "rimraf dist"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Noah-Lc/react-native-onboarding-wizard"
+  },
+  "keywords": [],
+  "author": "Nouh Belahcen",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Noah-Lc/react-native-onboarding-wizard/issues"
+  },
+  "homepage": "https://github.com/Noah-Lc/react-native-onboarding-wizard.git#readme",
+  "description": ""
+}
