@@ -29,12 +29,24 @@
     "type": "git",
     "url": "git+https://github.com/Noah-Lc/react-native-onboarding-wizard"
   },
-  "keywords": [],
+  "keywords": [
+    "react-native",
+    "expo",
+    "onboarding",
+    "wizard",
+    "steps",
+    "multi-step",
+    "form",
+    "intro",
+    "tutorial",
+    "react-native-component",
+    "react-native-expo"
+  ],
   "author": "Nouh Belahcen",
-  "license": "ISC",
+  "license": "MIT",
   "bugs": {
     "url": "https://github.com/Noah-Lc/react-native-onboarding-wizard/issues"
   },
   "homepage": "https://github.com/Noah-Lc/react-native-onboarding-wizard.git#readme",
-  "description": ""
+  "description": "A customizable onboarding wizard for React Native and Expo apps with steps, validation, transitions, and persistence."
 }
