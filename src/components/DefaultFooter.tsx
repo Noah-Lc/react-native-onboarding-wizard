@@ -11,8 +11,8 @@ export default function DefaultFooter({ isLast, canNext, onNext, labels, useSkip
   return (
     <View style={styles.container}>
       <DefaultButton
-        label={isLast ? labels.finish : canNext ? labels.next : labels.skip}
-        disabled={!canNext}
+        label={label}
+        disabled={disabled}
         onPress={onNext}
       />
     </View>
